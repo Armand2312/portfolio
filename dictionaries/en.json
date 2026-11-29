@@ -70,7 +70,7 @@
             "assistloft": {
                 "title": "Assistloft",
                 "job": "Software Developer",
-                "description": "Contributing to the development of a social media management platform, working across frontend and backend functionality using React, Python, and Django. Implementing API integrations, developing features for social media account management and messaging, and working with AWS services, PostgreSQL, and background task processing. Collaborating with the development team to implement new features, troubleshoot issues, and improve application reliability."
+                "description": "Contributing to the development of a social media management platform, working across frontend and backend functionality using React, Python, and Django. Implementing API integrations, developing features for social media account management and messaging, and working with AWS services and background task processing. Collaborating with the development team to implement new features, troubleshoot issues, and improve application reliability."
             }
         }
     },
@@ -89,7 +89,17 @@
     "about": {
         "label": "Who am I",
         "title": "About me",
-        "description": "I'm a software developer with a background in Computer Science and a strong interest in building modern web applications. I enjoy turning ideas into functional products, solving technical problems, and continuously improving my skills. My experience has primarily been in frontend development with React and Next.js, but I've also worked with backend technologies, databases, and API integrations. I enjoy understanding how different parts of an application work together, rather than focusing solely on the interface. I'm particularly interested in full-stack development and building applications that solve real-world problems. I'm always looking for opportunities to learn from experienced developers, explore new technologies, and contribute to meaningful projects."
+        "description": "I'm a software developer with a background in Computer Science and a strong interest in building modern web applications. I enjoy turning ideas into functional products, solving technical problems, and continuously improving my skills. My experience has primarily been in frontend development with React and Next.js, but I've also worked with backend technologies, databases, and API integrations. I enjoy understanding how different parts of an application work together, rather than focusing solely on the interface. I'm particularly interested in full-stack development and building applications that solve real-world problems. I'm always looking for opportunities to learn from experienced developers, explore new technologies, and contribute to meaningful projects.",
+        "traits": {
+            "problemSolving": "Problem Solving",
+            "cleanCode": "Clean & Maintainable Code",
+            "learning": "Continuous Learning"
+        },
+        "details": {
+            "location": { "label": "Location", "value": "Cyprus" },
+            "education": { "label": "Education", "value": "BSc Computer Science", "note": "University of Surrey (First Class)" },
+            "availability": { "label": "Availability", "value": "Open to remote opportunities" }
+        }
     },
     "contact": {
         "label": "Contact",

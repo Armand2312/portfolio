@@ -70,7 +70,7 @@
             "assistloft": {
                 "title": "Assistloft",
                 "job": "Yazılım Geliştirici",
-                "description": "React, Python ve Django teknolojilerini kullanarak bir sosyal medya yönetim platformunun frontend ve backend geliştirme süreçlerine katkıda bulunuyorum. API entegrasyonları gerçekleştiriyor, sosyal medya hesap yönetimi ve mesajlaşma özellikleri üzerinde çalışıyorum. AWS servisleri, PostgreSQL ve arka plan görev işleme sistemleriyle çalışıyorum. Yeni özelliklerin geliştirilmesi, hataların giderilmesi ve uygulamanın güvenilirliğinin artırılması için geliştirme ekibiyle birlikte çalışıyorum."
+                "description": "React, Python ve Django teknolojilerini kullanarak bir sosyal medya yönetim platformunun frontend ve backend geliştirme süreçlerine katkıda bulunuyorum. API entegrasyonları gerçekleştiriyor, sosyal medya hesap yönetimi ve mesajlaşma özellikleri üzerinde çalışıyorum. AWS servisleri ve arka plan görev işleme sistemleriyle çalışıyorum. Yeni özelliklerin geliştirilmesi, hataların giderilmesi ve uygulamanın güvenilirliğinin artırılması için geliştirme ekibiyle birlikte çalışıyorum."
             }
         }
     },
@@ -89,7 +89,17 @@
     "about": {
         "label": "Ben kimim",
         "title": "Hakkımda",
-        "description": "Bilgisayar Bilimleri geçmişine sahip, modern web uygulamaları geliştirmeye ilgi duyan bir yazılım mühendisiyim. Fikirleri çalışan ürünlere dönüştürmekten, teknik problemleri çözmekten ve kendimi sürekli geliştirmekten keyif alıyorum. Deneyimim ağırlıklı olarak React ve Next.js ile frontend geliştirme üzerine olsa da backend teknolojileri, veritabanları ve API entegrasyonlarıyla da çalıştım. Yalnızca kullanıcı arayüzüne odaklanmak yerine, bir uygulamanın farklı bileşenlerinin nasıl birlikte çalıştığını anlamayı önemsiyorum. Özellikle full-stack geliştirme ve gerçek dünyadaki problemlere çözüm üreten uygulamalar geliştirmekle ilgileniyorum. Deneyimli geliştiricilerden öğrenebileceğim, yeni teknolojiler keşfedebileceğim ve anlamlı projelere katkıda bulunabileceğim fırsatlara açığım."
+        "description": "Bilgisayar Bilimleri geçmişine sahip, modern web uygulamaları geliştirmeye ilgi duyan bir yazılım mühendisiyim. Fikirleri çalışan ürünlere dönüştürmekten, teknik problemleri çözmekten ve kendimi sürekli geliştirmekten keyif alıyorum. Deneyimim ağırlıklı olarak React ve Next.js ile frontend geliştirme üzerine olsa da backend teknolojileri, veritabanları ve API entegrasyonlarıyla da çalıştım. Yalnızca kullanıcı arayüzüne odaklanmak yerine, bir uygulamanın farklı bileşenlerinin nasıl birlikte çalıştığını anlamayı önemsiyorum. Özellikle full-stack geliştirme ve gerçek dünyadaki problemlere çözüm üreten uygulamalar geliştirmekle ilgileniyorum. Deneyimli geliştiricilerden öğrenebileceğim, yeni teknolojiler keşfedebileceğim ve anlamlı projelere katkıda bulunabileceğim fırsatlara açığım.",
+        "traits": {
+            "problemSolving": "Problem Çözme",
+            "cleanCode": "Temiz ve Sürdürülebilir Kod",
+            "learning": "Sürekli Öğrenme"
+        },
+        "details": {
+            "location": { "label": "Konum", "value": "Kıbrıs" },
+            "education": { "label": "Eğitim", "value": "Bilgisayar Bilimleri Lisans", "note": "Surrey Üniversitesi (Birinci Sınıf Onur Derecesi)" },
+            "availability": { "label": "Müsaitlik", "value": "Uzaktan çalışma fırsatlarına açığım" }
+        }
     },
     "contact": {
         "label": "İletişim",
