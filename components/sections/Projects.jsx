@@ -8,7 +8,7 @@ export default function Projects({ dictionary }) {
     const columns = projects.length >= 3 ? "md:grid-cols-2 lg:grid-cols-3" : "md:grid-cols-2";
 
     return (
-        <section id="projects" aria-labelledby="projects-heading" className="projects py-12 sm:py-16">
+        <section id="projects" aria-labelledby="projects-heading" className="projects py-8 sm:py-10">
             <div className="portfolio-container">
                 <SectionHeader id="projects-heading" label={content.label} title={content.title} action={{ href: allProjectsUrl, label: content.viewAll }} />
                 <div className={`grid min-w-0 grid-cols-1 items-stretch gap-5 ${columns}`}>
