@@ -31,7 +31,8 @@ export default function Hero({ dictionary }) {
                 <Sparkle className="right-[6%] top-48 size-16" />
             </div>
 
-            <div className="portfolio-container grid min-w-0 gap-x-14 gap-y-8 py-10 sm:py-14 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:items-center lg:py-16">
+            {/* Min heights fit the longer (Turkish) copy at each breakpoint, so the hero keeps the same height when switching language. */}
+            <div className="portfolio-container grid min-h-[66.5rem] min-w-0 content-center gap-x-14 gap-y-8 py-10 sm:min-h-[56.5rem] sm:py-14 lg:min-h-[46rem] lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:items-center lg:py-16 xl:min-h-[42.5rem]">
                 <div className="min-w-0">
                     <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-accent/15 bg-accent/10 px-3 py-1 text-[0.6875rem] leading-5 text-accent">
                         <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
