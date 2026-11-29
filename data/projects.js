@@ -1,3 +1,5 @@
+export const allProjectsUrl = "https://github.com/Armand2312?tab=repositories";
+
 export const projects = [
     {
         id: "ecommerce-storefront",

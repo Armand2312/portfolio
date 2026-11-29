@@ -39,6 +39,7 @@
         "label": "Featured Work",
         "title": "Projects",
         "viewCode": "View Code",
+        "viewAll": "View all projects",
         "liveDemo": "Live Demo",
         "items": {
             "ecommerce-admin": {

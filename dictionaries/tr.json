@@ -39,6 +39,7 @@
         "label": "Öne Çıkan Çalışmalar",
         "title": "Projelerim",
         "viewCode": "Kodu Görüntüle",
+        "viewAll": "Tüm projeleri gör",
         "liveDemo": "Canlı Demo",
         "items": {
             "ecommerce-admin": {
