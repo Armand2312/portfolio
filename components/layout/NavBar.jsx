@@ -36,12 +36,6 @@ export default function NavBar({ locale, dictionary }) {
         }
     }
 
-    // Native links preserve the current anchor without changing locale routing.
-    function handleLanguageClick(event, nextLocale) {
-        event.currentTarget.href = `/${nextLocale}${window.location.hash}`;
-        closeMenu();
-    }
-
     return (
         <header className="sticky top-0 z-50 border-b border-divider bg-background/90 backdrop-blur-md" onKeyDown={handleKeyDown}>
             <nav aria-label={content.mainNavigation} className="portfolio-container flex min-h-16 flex-wrap items-center justify-between gap-x-3 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:gap-x-8">
@@ -70,9 +64,11 @@ export default function NavBar({ locale, dictionary }) {
 
                     <div role="group" aria-label={content.languageSelection} className="flex items-center rounded-lg border border-border p-0.5">
                         {supportedLocales.map((language) => (
-                            <a key={language} href={`/${language}`} lang={language} hrefLang={language} aria-label={languageNames[language]} aria-current={locale === language ? "page" : undefined} onClick={(event) => handleLanguageClick(event, language)} className={`flex h-8 min-w-9 items-center justify-center rounded-md px-2 text-xs font-medium motion-safe:transition-colors ${locale === language ? "bg-surface-raised text-accent" : "text-secondary hover:text-accent"}`}>
+                            // Client-side navigation with scroll={false} keeps the reader where they are.
+                            // The URL drops any old #section, so the new page doesn't jump back to it.
+                            <Link key={language} href={`/${language}`} scroll={false} lang={language} hrefLang={language} aria-label={languageNames[language]} aria-current={locale === language ? "page" : undefined} onClick={closeMenu} className={`flex h-8 min-w-9 items-center justify-center rounded-md px-2 text-xs font-medium motion-safe:transition-colors ${locale === language ? "bg-surface-raised text-accent" : "text-secondary hover:text-accent"}`}>
                                 {language.toUpperCase()}
-                            </a>
+                            </Link>
                         ))}
                     </div>
 
