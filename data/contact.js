@@ -2,7 +2,8 @@ export const contactLinks = [
     {
         id: "email",
         href: "mailto:armand.oral231@gmail.com",
-        displayText: "armand.oral231@gmail.com"
+        displayText: "armand.oral231@gmail.com",
+        highlight: true
     },
     {
         id: "github",

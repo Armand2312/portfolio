@@ -114,6 +114,7 @@
         "rights": "All rights reserved.",
         "quickLinks": "Quick Links",
         "socials": "Socials",
-        "description": "Software developer focused on building modern and user-friendly web applications."
+        "description": "Software developer focused on building modern and user-friendly web applications.",
+        "builtWith": "Built with Next.js"
     }
 }

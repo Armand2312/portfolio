@@ -114,6 +114,7 @@
         "rights": "Tüm hakları saklıdır.",
         "quickLinks": "Linkler",
         "socials": "Sosyaller",
-        "description": "Modern ve kullanıcı dostu web uygulamaları geliştirmeye odaklanan bir yazılım mühendisi."
+        "description": "Modern ve kullanıcı dostu web uygulamaları geliştirmeye odaklanan bir yazılım mühendisi.",
+        "builtWith": "Next.js ile geliştirildi"
     }
 }

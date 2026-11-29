@@ -8,8 +8,7 @@ import { supportedLocales } from "@/lib/locales";
 import { contactLinks } from "@/data/contact";
 import { contactIcons } from "@/components/ui/icons";
 import { externalLinkProps } from "@/lib/links";
-
-const sections = ["projects", "experience", "education", "about", "contact"];
+import { sections } from "@/data/sections";
 
 // Each language is named in its own language, so these stay the same in every locale.
 const languageNames = { en: "English", tr: "Türkçe" };
