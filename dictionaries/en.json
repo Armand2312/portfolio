@@ -4,7 +4,6 @@
         "description": "Personal portfolio showcasing my projects, experience, and skills."
     },
     "hero": {
-        "greeting": "Hello, I'm Armand",
         "description": "I'm Armand, a software developer building modern, responsive web applications with React, Next.js and related technologies. I enjoy turning ideas into practical, user-friendly applications.",
         "viewProject": "View My Projects",
         "availability": "Available for opportunities",
@@ -110,7 +109,6 @@
         "linkedin": "LinkedIn"
     },
     "footer": {
-        "role": "Software Developer",
         "rights": "All rights reserved.",
         "quickLinks": "Quick Links",
         "socials": "Socials",

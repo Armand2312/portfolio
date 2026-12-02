@@ -3,6 +3,8 @@ import "../globals.css";
 import NavBar from "@/components/layout/NavBar";
 import { getDictionary } from "@/lib/dictionaries";
 import Footer from "@/components/layout/Footer";
+import { defaultLocale, supportedLocales } from "@/lib/locales";
+import { siteUrl } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -21,13 +23,42 @@ const sourceSerif = Source_Serif_4({
   axes: ["opsz"],
 });
 
+// Pre-render /en and /tr at build time; any other locale is a 404.
+export function generateStaticParams() {
+  return supportedLocales.map((locale) => ({ locale }));
+}
+
+export const dynamicParams = false;
+
+const openGraphLocales = { en: "en_US", tr: "tr_TR" };
+
 export async function generateMetadata({ params }) {
   const { locale } = await params;
-  const dictionary = await getDictionary(locale);
+  const { title, description } = (await getDictionary(locale)).browser;
 
   return {
-    title: dictionary.browser.title,
-    description: dictionary.browser.description,
+    metadataBase: new URL(siteUrl),
+    title,
+    description,
+    // Tells search engines that /en and /tr are translations of the same page.
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        ...Object.fromEntries(supportedLocales.map((code) => [code, `/${code}`])),
+        "x-default": `/${defaultLocale}`,
+      },
+    },
+    // Link previews. The image itself comes from opengraph-image.js.
+    openGraph: {
+      type: "website",
+      url: `/${locale}`,
+      siteName: "Armand Oral",
+      title,
+      description,
+      locale: openGraphLocales[locale],
+      alternateLocale: supportedLocales.filter((code) => code !== locale).map((code) => openGraphLocales[code]),
+    },
+    twitter: { card: "summary_large_image", title, description },
   };
 }
 

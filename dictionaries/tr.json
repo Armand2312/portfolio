@@ -4,7 +4,6 @@
         "description": "Projelerimi, deneyimimi ve yeteneklerimi gösteren kişisel portföyüm."
     },
     "hero": {
-        "greeting": "Merhaba, ben Armand",
         "description": "Ben Armand. React, Next.js ve ilgili teknolojilerle modern, duyarlı web uygulamaları geliştiren bir yazılım mühendisiyim. Fikirleri kullanışlı, kullanıcı dostu uygulamalara dönüştürmekten keyif alıyorum.",
         "viewProject": "Projelerimi Görüntüle",
         "availability": "Yeni fırsatlara açığım",
@@ -110,7 +109,6 @@
         "linkedin": "LinkedIn"
     },
     "footer": {
-        "role": "Yazılım Mühendisi",
         "rights": "Tüm hakları saklıdır.",
         "quickLinks": "Linkler",
         "socials": "Sosyaller",
