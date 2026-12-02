@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowUpRight, Layers } from "lucide-react";
 import { GithubIcon } from "@/components/ui/icons";
 import { externalLinkProps } from "@/lib/links";
@@ -7,9 +8,13 @@ export default function ProjectCard({ project, dictionary }) {
 
     return (
         <article aria-labelledby={`project-${project.id}`} className="flex min-w-0 flex-col rounded-xl border border-border bg-surface/40 p-2 motion-safe:transition-colors hover:border-accent/50">
-            {/* Placeholder art until project screenshots are added. */}
+            {/* Screenshot, cropped to 16:9 from the top so the page header stays visible. Placeholder art if there is none. */}
             <div aria-hidden="true" className="relative isolate aspect-video shrink-0 overflow-hidden rounded-lg border border-border/60 bg-surface">
-                <Layers size={44} strokeWidth={1} className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-accent/60" />
+                {project.image ? (
+                    <Image src={project.image} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-top" />
+                ) : (
+                    <Layers size={44} strokeWidth={1} className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-accent/60" />
+                )}
             </div>
 
             <div className="flex flex-1 flex-col px-3 pb-1 pt-4">
