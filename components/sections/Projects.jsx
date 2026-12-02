@@ -1,15 +1,17 @@
-import { projects } from "@/data/projects";
+import { allProjectsUrl, projects } from "@/data/projects";
 import ProjectCard from "../cards/ProjectCard";
+import SectionHeader from "../ui/SectionHeader";
 
 export default function Projects({ dictionary }) {
+    const content = dictionary.projects;
+    // Only use a third column once there are enough projects to fill it.
+    const columns = projects.length >= 3 ? "md:grid-cols-2 lg:grid-cols-3" : "md:grid-cols-2";
+
     return (
-        <section id="projects" aria-labelledby="projects-heading" className="projects bg-[#031321] py-9 sm:py-12">
+        <section id="projects" aria-labelledby="projects-heading" className="projects py-8 sm:py-10">
             <div className="portfolio-container">
-                <div className="mb-5">
-                    <p className="mb-1 text-[0.6875rem] font-medium tracking-[0.2em] text-accent uppercase">{dictionary.projects.label}</p>
-                    <h2 id="projects-heading" className="font-serif text-3xl font-normal text-foreground sm:text-4xl">{dictionary.projects.title}</h2>
-                </div>
-                <div className="grid min-w-0 grid-cols-1 items-stretch gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <SectionHeader id="projects-heading" label={content.label} title={content.title} action={{ href: allProjectsUrl, label: content.viewAll }} />
+                <div className={`grid min-w-0 grid-cols-1 items-stretch gap-5 ${columns}`}>
                     {projects.map((project) => (
                         <ProjectCard key={project.id} project={project} dictionary={dictionary} />
                     ))}
