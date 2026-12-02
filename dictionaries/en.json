@@ -4,7 +4,6 @@
         "description": "Personal portfolio showcasing my projects, experience, and skills."
     },
     "hero": {
-        "greeting": "Hello, I'm Armand",
         "description": "I'm Armand, a software developer building modern, responsive web applications with React, Next.js and related technologies. I enjoy turning ideas into practical, user-friendly applications.",
         "viewProject": "View My Projects",
         "availability": "Available for opportunities",
@@ -69,7 +68,7 @@
             },
             "assistloft": {
                 "title": "Assistloft",
-                "job": "Software Developer",
+                "job": "Full Stack Developer",
                 "description": "Contributing to the development of a social media management platform, working across frontend and backend functionality using React, Python, and Django. Implementing API integrations, developing features for social media account management and messaging, and working with AWS services and background task processing. Collaborating with the development team to implement new features, troubleshoot issues, and improve application reliability."
             }
         }
@@ -110,7 +109,6 @@
         "linkedin": "LinkedIn"
     },
     "footer": {
-        "role": "Software Developer",
         "rights": "All rights reserved.",
         "quickLinks": "Quick Links",
         "socials": "Socials",

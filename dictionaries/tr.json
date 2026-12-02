@@ -4,7 +4,6 @@
         "description": "Projelerimi, deneyimimi ve yeteneklerimi gösteren kişisel portföyüm."
     },
     "hero": {
-        "greeting": "Merhaba, ben Armand",
         "description": "Ben Armand. React, Next.js ve ilgili teknolojilerle modern, duyarlı web uygulamaları geliştiren bir yazılım mühendisiyim. Fikirleri kullanışlı, kullanıcı dostu uygulamalara dönüştürmekten keyif alıyorum.",
         "viewProject": "Projelerimi Görüntüle",
         "availability": "Yeni fırsatlara açığım",
@@ -69,7 +68,7 @@
             },
             "assistloft": {
                 "title": "Assistloft",
-                "job": "Yazılım Geliştirici",
+                "job": "Full Stack Geliştirici",
                 "description": "React, Python ve Django teknolojilerini kullanarak bir sosyal medya yönetim platformunun frontend ve backend geliştirme süreçlerine katkıda bulunuyorum. API entegrasyonları gerçekleştiriyor, sosyal medya hesap yönetimi ve mesajlaşma özellikleri üzerinde çalışıyorum. AWS servisleri ve arka plan görev işleme sistemleriyle çalışıyorum. Yeni özelliklerin geliştirilmesi, hataların giderilmesi ve uygulamanın güvenilirliğinin artırılması için geliştirme ekibiyle birlikte çalışıyorum."
             }
         }
@@ -110,7 +109,6 @@
         "linkedin": "LinkedIn"
     },
     "footer": {
-        "role": "Yazılım Mühendisi",
         "rights": "Tüm hakları saklıdır.",
         "quickLinks": "Linkler",
         "socials": "Sosyaller",
