@@ -31,4 +31,4 @@ lib/            locale, dictionary, link and site-URL helpers
 
 ## Deployment
 
-Hosted on Vercel. The production URL is picked up automatically for metadata, the sitemap and robots.txt. With a custom domain, set the `SITE_URL` environment variable (e.g. `https://example.com`).
+Hosted on Vercel at [armand-oral.vercel.app](https://armand-oral.vercel.app). The address used in metadata, the sitemap and robots.txt is set in `lib/site.js`. Set the `SITE_URL` environment variable to override it (e.g. for a custom domain).
