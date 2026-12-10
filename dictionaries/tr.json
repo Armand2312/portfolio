@@ -102,8 +102,8 @@
     },
     "contact": {
         "label": "İletişim",
-        "title": "İletişime Geçelim",
-        "description": "Aklınızda bir proje mi var, bir iş fırsatı mı sunmak istiyorsunuz, yoksa sadece merhaba mı demek istediniz? Yeni insanlarla tanışmaya ve ilgi çekici sohbetlere her zaman açığım.",
+        "title": "Bana ulaşın",
+        "description": "Şu anda full stack ve frontend pozisyonlarına açığım; uzaktan ya da Kıbrıs'ta. Bana en kolay e-posta ile ulaşabilirsiniz, genellikle bir gün içinde dönüş yaparım.",
         "email": "E-posta",
         "github": "GitHub",
         "linkedin": "LinkedIn"
